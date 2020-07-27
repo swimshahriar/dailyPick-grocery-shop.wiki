@@ -1,6 +1,6 @@
 ### This page contains the user stories of our project.
 
-#### Number: 1
+#### Number: 01
 As an owner/admin,
 I want to add, edit, delete, and view my products. <br/>
 So that, I can manage my shop products.
@@ -13,15 +13,28 @@ Confirmation/Acceptance:
 - If any operation execution is a success or failure, the system will show a popup modal containing the success/error message.
 - Before deleting a product, the system will show a popup window containing a confirmation button and a cancel button.
 
-#### Number: 2
+#### Number: 02
 As a user,
 I want to have various payment options. <br/>
 So that, I can pay for my grocery shopping.
 
 Confirmation/Acceptance:
 
+- If a user is not authenticated, the system will redirect the user to the login/registration page.
 - On the cart page, there will be a pay button, which will bring up the payment menu.
-- On the payment menu, the user has to put their email and card info.
+- Users can select ‘cash on delivery’ or ‘pay now’.
+- If the user selects ‘pay now’, then the user has to put their email and card info.
 - Users can use various types of cards to pay the bill.
 - On success payment, there will be a success message and the user will be redirected to the orders page.
 - On failure system will show a popup message of error.
+
+#### Number: 03
+As a user,
+I want to have a shopping cart. <br/>
+So that, I can easily manage my products before purchasing.
+
+Confirmation/Acceptance:
+
+- Each product will have an “add to cart button”. If a user clicks that button, that product will be added to the cart.
+- In the cart page, the user will able to increase/decrease the product quantity, remove a product, or even clear out the whole cart.
+- After a successful order/purchase cart will become empty.
