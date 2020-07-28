@@ -39,6 +39,20 @@ We are building this shop to help people with buying their daily grocery items. 
 ## Overall Description
 
 ### 2.1 User Classes and Characteristics
+We want to develop an online daily grocery shop system. The ultimate control of our system would be
+distributed on the hands of three users.
+• Owner: The owner has all the right to take any decision he wants. He will be able to change admin
+and developers. If the admin or developer wants to change or update anything, they must take his
+permission.
+• Admin: Admin will have full access to this system. The admin will be able to manage any and
+every activity regarding the system. The admin will also be able to access the system. The admin may
+edit, add, delete or update all information stored in the database.
+• Developer: The Developer will have control of the development section of the system. The developer will
+be able to change or update any feature. But the developer won’t be able to fully access the system.
+The developer will be able to change the user interface and introduce a new design for the system.
+• General User: This system will try to build a connection between its users. The user must have a
+basic understanding of the computer or android system. The user must know how to operate a computer or
+an android phone. The user also must be familiar with terms like login, register, order system, etc.
 
 ### 2.2 User Needs
 E-Commerce offers the following advantages to consumers.<br/>
@@ -51,7 +65,10 @@ E-Commerce offers the following advantages to consumers.<br/>
 Through the Internet, customers can get the solution of their problems and track their delivery status. If a customer faces any while handling the products, they can quickly contact the business through the Internet.
 
 ### 2.3 Operating Environment
-
+As our system is basically a website, it can run on any operating system that has a JavaScript-enabled browser.
+At this time, we might not use any hosting site for our project. So, anyone can run the project on their local
+machine. After implementing a few major features, we will deploy it on the web to test our project. And after
+the completion of the project, we will deploy the production version of the project on the web.
 ### 2.4 Constrainsts
 
 Technical Constraints:
