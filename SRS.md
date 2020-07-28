@@ -41,12 +41,40 @@ We are building this shop to help people with buying their daily grocery items. 
 ### 2.1 User Classes and Characteristics
 
 ### 2.2 User Needs
+E-Commerce offers the following advantages to consumers.<br/>
+- **A large number of products collection**: Customers can choose products and services from any part of the world. E-Commerce store enables a business organization to stock its goods without considering the inventory cost. An E-Commerce business also provides a lot of choices for consumers to choose a product of his /her choice.
+- **Convenience**: Customers can choose products and services from anywhere in the world without moving from their workplace or home. If the necessity arises, people may restrict their shopping. E-commerce convenience customers to buy goods or services without causing any physical constraints to the consumers.
+- **Saves money**: The customer is free from bearing the value of the middlemen. To attract customers and to combat competitors, many business organizations offer products and services at lower prices. It saves cost for the buyers.
+- **Saves Time**: Online shopping is consumed less time for selection, buying, and paying for an online product. His /her product delivered to the customers’ doorsteps within a day. It saves the buyers time.
+- **Adequate information**: Internet use as the primary medium to conduct transactions in e-business. The Internet allows customers to search for product information, compare the prices and benefits, and finally evaluate its value before committing a purchase.
+
+Through the Internet, customers can get the solution of their problems and track their delivery status. If a customer faces any while handling the products, they can quickly contact the business through the Internet.
 
 ### 2.3 Operating Environment
 
 ### 2.4 Constrainsts
 
+Technical Constraints:
+
+* User must be internet use.
+* Product suitability
+* Technical limitations
+* Huge technological cost.
+* Delivery scheduling may be a major issue for the eCommerce site.
+
+Business Constraints:
+
+* Budget and market restrictions.
+* Resource limitations.
+* Legal issues.
+* Tax issue.
+
 ### 2.5 Assumptions
+
+* Users know e-commerce or online shopping.
+* Users may know English.
+* Users have an internet connection.
+* Users device supports internet connection.
 
 
 # Chapter 03
