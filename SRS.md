@@ -88,6 +88,11 @@ We will have two types of requirements, functional and non-functional. In this c
 - **Admin can manage products**: Admin will be able to add products and later the admin can also edit and delete those products.
 - **Shopping Cart**: Users will be able to add products by clicking the 'add to cart' button. In the cart page, the user will also be able to manipulate the quantity of each product.
 - **Payment**: Users will be able to make a payment with their cards and also they will have an option to pay later(cash on delivery).
+- **Order management(Admin side)**: In the admin dashboard, the admin will find an order page. In
+the orders page, the admin will be able to see the order details and can change the order status.
+
+- **Order management(Customer side)**: Customers will be able to see their orders in the user pro-
+file/orders page and also cancel an order if the order status is in ’Pending’ mode
 
 
 ### 3.2 Non Functional Requirements
