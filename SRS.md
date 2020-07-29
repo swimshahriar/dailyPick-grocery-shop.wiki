@@ -38,19 +38,21 @@ We are building this shop to help people with buying their daily grocery items. 
 
 ## Overall Description
 
+We will build an online grocery shop from scratch. We will focus on user needs and will try to full fill them properly. We will also have some roles for each of the users like developers, owners, general users, admin. In this chapter, we will talk about these things.
+
 ### 2.1 User Classes and Characteristics
 We want to develop an online daily grocery shop system. The ultimate control of our system would be
 distributed on the hands of three users.
-• Owner: The owner has all the right to take any decision he wants. He will be able to change admin
+- **Owner**: The owner has all the right to take any decision he wants. He will be able to change admin
 and developers. If the admin or developer wants to change or update anything, they must take his
 permission.
-• Admin: Admin will have full access to this system. The admin will be able to manage any and
+- **Admin**: Admin will have full access to this system. The admin will be able to manage any and
 every activity regarding the system. The admin will also be able to access the system. The admin may
 edit, add, delete or update all information stored in the database.
-• Developer: The Developer will have control of the development section of the system. The developer will
+- **Developer**: The Developer will have control of the development section of the system. The developer will
 be able to change or update any feature. But the developer won’t be able to fully access the system.
 The developer will be able to change the user interface and introduce a new design for the system.
-• General User: This system will try to build a connection between its users. The user must have a
+- **General User**: This system will try to build a connection between its users. The user must have a
 basic understanding of the computer or android system. The user must know how to operate a computer or
 an android phone. The user also must be familiar with terms like login, register, order system, etc.
 
@@ -77,7 +79,7 @@ Technical Constraints:
 * Product suitability
 * Technical limitations
 * Huge technological cost.
-* Delivery scheduling may be a major issue for the eCommerce site.
+* Delivery schedule may be a major issue for the eCommerce site.
 
 Business Constraints:
 
@@ -105,11 +107,12 @@ We will have two types of requirements, functional and non-functional. In this c
 - **Admin can manage products**: Admin will be able to add products and later the admin can also edit and delete those products.
 - **Shopping Cart**: Users will be able to add products by clicking the 'add to cart' button. In the cart page, the user will also be able to manipulate the quantity of each product.
 - **Payment**: Users will be able to make a payment with their cards and also they will have an option to pay later(cash on delivery).
+- **Product Filtering**: On top of the products list page, user will find a search bar, where users can search for products throughout the shop. Users will also able to filter products by category and offers.
+- **Product Review and Rating**: Users can only give ratings and reviews if the user has purchased that product and also authenticated. The Rating range will be 1 to 5.
 - **Order management(Admin side)**: In the admin dashboard, the admin will find an order page. In
 the orders page, the admin will be able to see the order details and can change the order status.
-
 - **Order management(Customer side)**: Customers will be able to see their orders in the user pro-
-file/orders page and also cancel an order if the order status is in ’Pending’ mode
+file/orders page and also cancel an order if the order status is in ’Pending’ mode.
 
 
 ### 3.2 Non Functional Requirements
