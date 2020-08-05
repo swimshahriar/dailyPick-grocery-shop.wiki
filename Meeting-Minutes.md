@@ -1,7 +1,7 @@
 ### Meeting Minutes 1
 
-Date/Location: 02-08-2020, google meet.<br>
-Attendees: [S. M. Shahriar, Tarik Ahmed, Abu Saleh Akash] <br>
+Date/Location: 02-08-2020, Google Meet.<br>
+Attendees: [S. M. Shahriar (SHS), Tarik Ahmed (TAD), Abu Saleh Akash (ASA)] <br>
 Start Time: [11:00 pm]<br>
 End Time: [11:53 pm]<br>
 
@@ -14,9 +14,9 @@ End Time: [11:53 pm]<br>
 
 1. Create GitHub pages for meeting minutes and meeting agenda.
 2. Maintaining Trello cards.
-3. maintaining new channels for slack. 
-4. need to research at list two coding standards.
-5. need to study for the documentation tool.
+3. Maintaining new channels for slack. 
+4. Need to research at list two coding standards.
+5. Need to study for the documentation tool.
 
 
 <html> 
