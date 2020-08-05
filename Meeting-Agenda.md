@@ -1,6 +1,6 @@
 ### Meeting Agenda 1
 
-Date/Location: 02-august-2020 at 11:10 in online
+Date/Location: 02-august-2020 at 11:00pm, on Google Meet.
 
 #### Information Updates/Reminders
 
@@ -25,7 +25,5 @@ Date/Location: 02-august-2020 at 11:10 in online
 
 * Allocate one/two team members to check coding standards. They should come up with at least two coding standards.
 
-* Allocate one/two team members to check the document, citation tool(s).
-They should come up with at-least 1/2 tools (with a summary of
-the usage, advantages, and disadvantages) for source code level
-documentation.
+* Allocate one/two team members to check the document, citation tool(s). They should come up with at-least 1/2 tools (with a summary of
+the usage, advantages, and disadvantages) for source code documentation.
