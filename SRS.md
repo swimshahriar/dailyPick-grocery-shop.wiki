@@ -16,11 +16,18 @@ This SRS is intended for:
 - Developers
 - Project Testers
 
+General Users:
+
+- Admin
+- Customer
+
 ### 1.3 Intended Use
 
 - **Project Managers**: This SRS will help the project managers to structure his/her team. So, the project can be done within the deadline and also meets all the requirements.
 - **Developers**: Developers will be able to focus on the part that is needed and can work in the right way. This will increase the productivity of the developers.
 - **Project Testers**: This SRS will help testers to test the product efficiently and find bugs.
+- **Admin**: Admin will use the website to sell the products to the customers.
+- **Customers**: Customers will use the website to buy grocery items.
 
 ### 1.4 Product Scope
 
@@ -29,7 +36,7 @@ We are building this shop to help people with buying their daily grocery items. 
 - It will have all the various types of grocery items.
 - It will have a nice user-friendly UI.
 - Users will be able to write reviews and rate a product after purchasing that product.
-- It will have stripe payment and cash on delivery, which means the user will be able to make payment at the time of order or after receiving the product.
+- It will have multiple card payments and cash on delivery, which means the user will be able to make payment at the time of order with multiple or single card or after receiving the product.
 - It will have a good order processing system, which means a user can keep track of their order status.
 - It will have the option to cancel an order if the order is in pending status.
 
@@ -104,15 +111,17 @@ We will have two types of requirements, functional and non-functional. In this c
 
 ### 3.1 Functional Requirements
 
-- **Admin can manage products**: Admin will be able to add products and later the admin can also edit and delete those products.
+- **Admin can manage products**: Admin will be able to add products and later the admin can also edit, archive, and delete those products.
 - **Shopping Cart**: Users will be able to add products by clicking the 'add to cart' button. In the cart page, the user will also be able to manipulate the quantity of each product.
 - **Payment**: Users will be able to make a payment with their cards and also they will have an option to pay later(cash on delivery).
-- **Product Filtering**: On top of the products list page, user will find a search bar, where users can search for products throughout the shop. Users will also able to filter products by category and offers.
+- **Product Filtering**: On top of the products list page, the user will find a search bar, where users can search for products throughout the shop. Users will also able to filter products by category and offers.
 - **Product Review and Rating**: Users can only give ratings and reviews if the user has purchased that product and also authenticated. The Rating range will be 1 to 5.
 - **Order management(Admin side)**: In the admin dashboard, the admin will find an order page. In
 the orders page, the admin will be able to see the order details and can change the order status.
 - **Order management(Customer side)**: Customers will be able to see their orders in the user pro-
 file/orders page and also cancel an order if the order status is in ’Pending’ mode.
+
+ ** **For more details about the functional requirements check the [User Story](https://github.com/swimshahriar/dailyPick-grocery-shop/wiki/User-Story) page.**
 
 
 ### 3.2 Non Functional Requirements
