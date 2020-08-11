@@ -6,7 +6,7 @@ The most popular way to combine words into a single string is by removing spaces
 ### Coding Standerd :
 There is no best way to combine words. The commonly used coding standard for combining words are camel case and pascal case.<br>
 ### Camel Case (camelCase):<br>
-Camel case combines words by capitalizing all words following the first word and removing the space between words as follows:<br>
+Camel case (stylized as camelCase; also known as camel caps or more formally as medial capitals) is the practice of writing phrases such that each word or abbreviation in the middle of the phrase begins with a capital letter, with no intervening spaces or punctuation.<br>
 #### General: user login password <br>
 #### Camel Case: userLoginPassword <br>
 Camel case is a popular coding standard to combine words from a single concept. It uses as a convention in the variable declaration in many programming languages.<br>
@@ -21,7 +21,7 @@ let studentGrade = 'A';
 ```
 
 ### Pascal Case (PascalCase):
-Pascal case combines words by capitalizing all words and removing the space between words as follow:
+PascalCase is a naming convention in which the first letter of each word in a compound word is capitalized.
 #### General: user login password <br>
 #### Pascal Case: UserLoginPassword <br>
 Pascal case is also a popular coding standard to combine words from a single concept. It uses as a convention in declaring classes in many programming languages.<br>
