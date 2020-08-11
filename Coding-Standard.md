@@ -10,11 +10,45 @@ Camel case combines words by capitalizing all words following the first word and
 #### General: user login password <br>
 #### Camel Case: userLoginPassword <br>
 Camel case is a popular coding standard to combine words from a single concept. It uses as a convention in the variable declaration in many programming languages.<br>
-We will use Camel Case for Constant name and variable name.<br>
+**We will use Camel Case for Constant name and variable name.**<br>
+example:
+```
+// constant
+const studentId = 1;
+
+// variable
+let studentGrade = 'A';
+```
+
 ### Pascal Case (PascalCase):
 Pascal case combines words by capitalizing all words and removing the space between words as follow:
 #### General: user login password <br>
 #### Pascal Case: UserLoginPassword <br>
 Pascal case is also a popular coding standard to combine words from a single concept. It uses as a convention in declaring classes in many programming languages.<br>
-We will use Pascal Case for Object name and component name.
+**We will use Pascal Case for Object name and component name.** <br/>
+example:
+```
+// Student Object
+const StudentObject = {
+    id: 1,
+    name: 'name of the student',
+    email: 'student@email.com'
+}
 
+// functional component
+const NavigationLinks = () => {
+   return ;
+}
+```
+### Indentation:
+**We will use 4 spaces for indentation with K&R style [variant 1TBS (OTBS)].** <br/>
+example:
+```
+const StudentGrade = (grade) => {
+    if(grade >= 60) {
+        return 'passed!';
+    } else {
+        return 'failed!';
+    }
+}
+```
