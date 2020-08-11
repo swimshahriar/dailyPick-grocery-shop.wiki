@@ -7,7 +7,7 @@ End Time: [11:53 pm]<br>
 
 #### Decisions
 
-* we will use javascript as a programming language.
+* We will use javascript as a programming language.
 * For front-end development we will use react.js and for back-end development, we will use express.js.
 
 #### Actions
@@ -57,7 +57,7 @@ End Time: [11:47 pm]<br>
 
 * We will use pascal case for Object name and component name.
 * We will use camel case for Constant name and variable name.
-* We will be used JSDoc for documentation tools.
+* We will use JSDoc for documentation tools.
 #### Actions
 
 1. Create GitHub pages for documentation tools and coding standards.
