@@ -42,3 +42,27 @@ Information Updates/Reminders
 * Allocate team members to maintain GitHub Wiki. 
 * Allocate team members to maintain slack.
 
+
+
+#### Meeting Agenda - 03
+Date/Location: 12-August-2020 at 11:00 pm on Google Meet.
+
+Information Updates/Reminders
+
+* The next 4-5 days, we are going to work on Use case diagram, 
+scenario and UI designing. 
+* Everyone should be able to use git, github wiki, Trello, Slack. 
+
+#### Decisions Needed
+
+* Decision about the tool that the team will use to draw use 
+case diagram. 
+
+#### General Items
+
+* Allocate team members to prepare UI Design for each of the 
+the function they will be working on. 
+* Allocate team members to prepare use case scenario for each of 
+the function they will be working on. 
+* Allocate team members to prepare use case diagram for each of 
+the function they will be working on.
