@@ -158,7 +158,7 @@
 
 ### Use Case 7
 
-**Use case Name**: Filter Shop Products<br/>
+**Use case Name**: Filter Shop Products.<br/>
 
 **Title**: Search Products.<br/>
 
