@@ -154,3 +154,227 @@
 - **Success**: Payment complete message and order placed message.
 - **Failure**: Stay on the same page and show an error.
 - **Exception**: Stay on the same page if possible.
+
+
+
+1. Filter Shop Products: 
+(A)
+
+Title: Search Products.
+
+
+Actor: Customer.
+
+Scenario: 
+
+•	Click on the search bar.
+•	Write the product name.
+•	Click on the ‘search button’.
+
+Exception:
+
+•	Required page not found.
+•	No internet connection.
+•	No database connection.
+
+Pre-condition:
+
+•	URL of the website.
+•	URL of the ‘Search Product’ page.
+•	At least a product is available on the website.
+
+Post-condition:
+
+•	Success: Show the searched product.
+•	Failure: Stay on the same page and show ‘sorry not found’ message.
+•	Exception: Stay on the same page and show an error message if possible.
+
+
+
+
+
+
+
+
+
+
+
+(B)
+
+Title: Filter Product.
+
+Actor: Customer.
+
+Scenario: 
+
+•	Click on the ‘Filter Product’ button.
+•	Click on different sections of the offered products.
+•	Click on the ‘discounted products’ section.
+
+Exception:
+
+•	Required page not found.
+•	No internet connection.
+•	No database connection.
+
+Pre-condition:
+
+•	URL of the website.
+•	The products are added to the ‘Categorize Products’ section.
+•	At least a product is available on the website.
+
+
+Post-condition:
+
+•	Success: Show the searched product.
+•	Failure: Stay on the same page and show an error message.
+•	Exception: Stay on the same page and show an error message if possible.
+
+
+
+
+(C)
+
+Title: Offered Products.
+
+Actor: Admin.
+
+Scenario: 
+
+•	Add product name, photo, and description.
+•	Add discounted price.
+•	Add products for a limited time.
+•	Check minimum requirements for each field.
+•	Temporarily save the products with updated prices in the database.
+•	Create different categories of products for sale (i.e. ‘Discounted Products’, ‘Flagship Sale’ etc.).
+•	Add products to the ‘Filter Product’ section.
+
+Exception:
+
+•	Required page not found.
+•	No internet connection.
+•	No database connection.
+
+Pre-condition:
+
+•	URL of the website.
+•	URL of the ‘Add Product’ page.
+•	Logged in as an Admin.
+•	At least a product is available on the website.
+
+
+Post-condition:
+
+•	Success: Add the product into various categories.
+•	Failure: Stay on the same page and show an error message.
+•	Exception: Stay on the same page and show an error message if possible.
+
+
+
+
+
+2. Rate and Review Products
+(A)
+
+Title: Rate Product.
+
+Actor: Customer.
+
+Scenario: 
+
+•	Click on the ‘Rate My Product’ button.
+•	Click on points from 1 to 5.
+•	Click on the ‘Update My Rating’ button.
+•	Click on points from 1 to 5.
+
+Exception:
+
+•	Required page not found.
+•	No internet connection.
+•	No database connection.
+
+Pre-condition:
+
+•	The customer is registered.
+•	URL of the website.
+•	At least a product is available on the website.
+
+
+Post-condition:
+
+•	Success: Show the rating of the product.
+•	Failure: Stay on the same page and show an error message.
+•	Exception: Stay on the same page and show an error message if possible.
+
+
+
+
+(B)
+
+Title: Review Product.
+
+Actor: Customer.
+
+Scenario: 
+
+•	Click on the ‘Review My Product’ button.
+•	Provide a text not more than 50 words.
+•	Click on the ‘Update My Review’ button.
+•	Provide a text not more than 50 words.
+
+Exception:
+
+•	Required page not found.
+•	No internet connection.
+•	No database connection.
+
+Pre-condition:
+
+•	The customer is registered.
+•	URL of the website.
+•	The products are added to the ‘discounted products’ section.
+•	At least a product is available on the website.
+
+
+Post-condition:
+
+•	Success: Show the review of the product.
+•	Failure: Stay on the same page and show an error message.
+•	Exception: Stay on the same page and show an error message if possible.
+
+
+
+
+(C)
+
+Title: Update Rating and Review.
+
+Actor: Admin.
+
+Scenario: 
+
+•	Click on the ‘Filter and Review’ section.
+•	Remove rating temporarily.
+•	Remove rating permanently.
+•	Remove review temporarily.
+•	Remove review permanently.
+
+Exception:
+
+•	Required page not found.
+•	No internet connection.
+•	No database connection.
+
+Pre-condition:
+
+•	Logged in as an Admin.
+•	URL of the website.
+•	At least a rating is available on the website.
+•	At least a review is available on the website.
+
+
+Post-condition:
+
+•	Success: Remove the rating or review.
+•	Failure: Stay on the same page and show an error message.
+•	Exception: Stay on the same page and show an error message if possible.
