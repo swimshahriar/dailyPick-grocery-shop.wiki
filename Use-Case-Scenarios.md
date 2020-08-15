@@ -265,35 +265,36 @@
 
 
 
+### Use Case 10
 
-2. Rate and Review Products
-(A)
+** Rate and Review Products**<br/>
 
-Title: Rate Product.
 
-Actor: Customer.
+**Title**: Rate Product.<br/>
 
-Scenario: 
+**Actor**: Customer.<br/>
+
+**Scenario**: <br/>
 
 •	Click on the ‘Rate My Product’ button.
 •	Click on points from 1 to 5.
 •	Click on the ‘Update My Rating’ button.
 •	Click on points from 1 to 5.
 
-Exception:
+**Exception**:<br/>
 
 •	Required page not found.
 •	No internet connection.
 •	No database connection.
 
-Pre-condition:
+**Pre-condition**:<br/>
 
 •	The customer is registered.
 •	URL of the website.
 •	At least a product is available on the website.
 
 
-Post-condition:
+**Post-condition**:<br/>
 
 •	Success: Show the rating of the product.
 •	Failure: Stay on the same page and show an error message.
@@ -301,27 +302,26 @@ Post-condition:
 
 
 
+### Use Case 11
 
-(B)
+**Title**: Review Product.<br/>
 
-Title: Review Product.
+**Actor**: Customer.<br/>
 
-Actor: Customer.
-
-Scenario: 
+**Scenario**: <br/>
 
 •	Click on the ‘Review My Product’ button.
 •	Provide a text not more than 50 words.
 •	Click on the ‘Update My Review’ button.
 •	Provide a text not more than 50 words.
 
-Exception:
+**Exception**:<br/>
 
 •	Required page not found.
 •	No internet connection.
 •	No database connection.
 
-Pre-condition:
+**Pre-condition**:<br/>
 
 •	The customer is registered.
 •	URL of the website.
@@ -329,22 +329,20 @@ Pre-condition:
 •	At least a product is available on the website.
 
 
-Post-condition:
+**Post-condition**:<br/>
 
 •	Success: Show the review of the product.
 •	Failure: Stay on the same page and show an error message.
 •	Exception: Stay on the same page and show an error message if possible.
 
 
+### Use Case 12
 
+**Title**: Update Rating and Review.<br/>
 
-(C)
+**Actor**: Admin.<br/>
 
-Title: Update Rating and Review.
-
-Actor: Admin.
-
-Scenario: 
+**Scenario**: <br/>
 
 •	Click on the ‘Filter and Review’ section.
 •	Remove rating temporarily.
@@ -352,13 +350,13 @@ Scenario:
 •	Remove review temporarily.
 •	Remove review permanently.
 
-Exception:
+**Exception**:<br/>
 
 •	Required page not found.
 •	No internet connection.
 •	No database connection.
 
-Pre-condition:
+**Pre-condition**:<br/>
 
 •	Logged in as an Admin.
 •	URL of the website.
@@ -366,7 +364,7 @@ Pre-condition:
 •	At least a review is available on the website.
 
 
-Post-condition:
+**Post-condition**:<br/>
 
 •	Success: Remove the rating or review.
 •	Failure: Stay on the same page and show an error message.
