@@ -185,9 +185,9 @@
 
 **Post-condition**:<br/>
 
-- Success: Show the searched product.
-- Failure: Stay on the same page and show ‘sorry not found’ message.
-- Exception: Stay on the same page and show an error message if possible.
+- **Success**: Show the searched product.
+- **Failure**: Stay on the same page and show ‘sorry not found’ message.
+- **Exception**: Stay on the same page and show an error message if possible.
 
 
 
@@ -219,9 +219,9 @@
 
 **Post-condition**:<br/>
 
-- Success: Show the searched product.
-- Failure: Stay on the same page and show an error message.
-- Exception: Stay on the same page and show an error message if possible.
+- **Success**: Show the searched product.
+- **Failure**: Stay on the same page and show an error message.
+- **Exception**: Stay on the same page and show an error message if possible.
 
 
 
@@ -258,9 +258,9 @@
 
 **Post-condition**:<br/>
 
-- Success: Add the product into various categories.
-- Failure: Stay on the same page and show an error message.
-- Exception: Stay on the same page and show an error message if possible.
+- **Success**: Add the product into various categories.
+- **Failure**: Stay on the same page and show an error message.
+- **Exception**: Stay on the same page and show an error message if possible.
 
 
 
@@ -296,9 +296,9 @@
 
 **Post-condition**:<br/>
 
-- Success: Show the rating of the product.
-- Failure: Stay on the same page and show an error message.
-- Exception: Stay on the same page and show an error message if possible.
+- **Success**: Show the rating of the product.
+- **Failure**: Stay on the same page and show an error message.
+- **Exception**: Stay on the same page and show an error message if possible.
 
 
 
@@ -331,9 +331,9 @@
 
 **Post-condition**:<br/>
 
-- Success: Show the review of the product.
-- Failure: Stay on the same page and show an error message.
-- Exception: Stay on the same page and show an error message if possible.
+- **Success**: Show the review of the product.
+- **Failure**: Stay on the same page and show an error message.
+- **Exception**: Stay on the same page and show an error message if possible.
 
 
 ### Use Case 12
@@ -366,6 +366,6 @@
 
 **Post-condition**:<br/>
 
-- Success: Remove the rating or review.
-- Failure: Stay on the same page and show an error message.
-- Exception: Stay on the same page and show an error message if possible.
+- **Success**: Remove the rating or review.
+- **Failure**: Stay on the same page and show an error message.
+- **Exception**: Stay on the same page and show an error message if possible.
