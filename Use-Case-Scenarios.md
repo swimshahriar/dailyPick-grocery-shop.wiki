@@ -156,34 +156,34 @@
 - **Exception**: Stay on the same page if possible.
 
 
+### Use Case 7
 
-1. Filter Shop Products: 
-(A)
+**Use case Name**: Filter Shop Products<br/>
 
-Title: Search Products.
+**Title**: Search Products.<br/>
 
 
-Actor: Customer.
+**Actor**: Customer.<br/>
 
-Scenario: 
+**Scenario**: 
 
 •	Click on the search bar.
 •	Write the product name.
 •	Click on the ‘search button’.
 
-Exception:
+**Exception**:<br/>
 
 •	Required page not found.
 •	No internet connection.
 •	No database connection.
 
-Pre-condition:
+**Pre-condition**:<br/>
 
 •	URL of the website.
 •	URL of the ‘Search Product’ page.
 •	At least a product is available on the website.
 
-Post-condition:
+**Post-condition**:<br/>
 
 •	Success: Show the searched product.
 •	Failure: Stay on the same page and show ‘sorry not found’ message.
@@ -192,39 +192,32 @@ Post-condition:
 
 
 
+### Use Case 8
 
+**Title**: Filter Product.<br/>
 
+**Actor**: Customer.<br/>
 
-
-
-
-
-(B)
-
-Title: Filter Product.
-
-Actor: Customer.
-
-Scenario: 
+**Scenario**: <br/>
 
 •	Click on the ‘Filter Product’ button.
 •	Click on different sections of the offered products.
 •	Click on the ‘discounted products’ section.
 
-Exception:
+**Exception**:<br/>
 
 •	Required page not found.
 •	No internet connection.
 •	No database connection.
 
-Pre-condition:
+**Pre-condition**:<br/>
 
 •	URL of the website.
 •	The products are added to the ‘Categorize Products’ section.
 •	At least a product is available on the website.
 
 
-Post-condition:
+**Post-condition**:<br/>
 
 •	Success: Show the searched product.
 •	Failure: Stay on the same page and show an error message.
@@ -233,13 +226,13 @@ Post-condition:
 
 
 
-(C)
+### Use Case 9
 
-Title: Offered Products.
+**Title**: Offered Products.<br/>
 
-Actor: Admin.
+**Actor**: Admin.<br/>
 
-Scenario: 
+**Scenario**: <br/>
 
 •	Add product name, photo, and description.
 •	Add discounted price.
@@ -249,13 +242,13 @@ Scenario:
 •	Create different categories of products for sale (i.e. ‘Discounted Products’, ‘Flagship Sale’ etc.).
 •	Add products to the ‘Filter Product’ section.
 
-Exception:
+**Exception**:<br/>
 
 •	Required page not found.
 •	No internet connection.
 •	No database connection.
 
-Pre-condition:
+**Pre-condition**:<br/>
 
 •	URL of the website.
 •	URL of the ‘Add Product’ page.
@@ -263,7 +256,7 @@ Pre-condition:
 •	At least a product is available on the website.
 
 
-Post-condition:
+**Post-condition**:<br/>
 
 •	Success: Add the product into various categories.
 •	Failure: Stay on the same page and show an error message.
