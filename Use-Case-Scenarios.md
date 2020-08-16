@@ -267,7 +267,7 @@
 
 ### Use Case 10
 
-**Use case Name:**Rate and Review Products.<br/>
+**Use case Name**: Rate and Review Products. <br/>
 
 
 **Title**: Rate Product.<br/>
