@@ -369,3 +369,82 @@
 - **Success**: Remove the rating or review.
 - **Failure**: Stay on the same page and show an error message.
 - **Exception**: Stay on the same page and show an error message if possible.
+
+### Use Case 13
+
+#### Title: Cancel Order<br/>
+#### Actor: Customer.<br/>
+#### Scenario: 
+* Click on the cancel order button.
+* Reconfirm for cancel order from the pending mode.
+* Cancel specific products from the order.
+#### Exception:
+* Required page not found.
+* No internet connection.
+* No database connection.
+#### Pre-condition:
+* The customer must be registered.
+* The order should be in pending mode.
+#### Post-condition:
+* Success: Show the confirmation message and cancel the order from the order list.
+* Failure: Stay on the same page and show the 'system error' message.
+* Exception: Stay on the same page and show an error message if possible.
+
+### Use Case 14
+
+#### Title: Customize Order <br/>
+#### Actor: Customer. <br/>
+#### Scenario: <br/>
+* Schedule orders by customizing time and details.
+* Change the delivery date.
+* Hold the delivery in an emergency.
+#### Exception:<br/>
+* Required page not found.
+* No internet connection.
+* No database connection.
+#### Pre-condition:<br/>
+* The customer must be registered.
+* Minimum requirements should need.
+#### Post-condition:<br/>
+* Success: Show the progress of massage and change delivery time from the database.
+* Failure: Stay on the same page and show an error message.
+* Exception: Stay on the same page and show an error message if possible.
+
+### Use Case 15
+#### Title: Verify Order<br/>
+#### Actor: Admin<br/>
+#### Scenario: <br/>
+* Verify order by track order id from order details.
+* Hold the order if need.
+* Click on the 'verified button for the next move.
+#### Exception:<br/>
+* Required page not found.
+* No internet connection.
+* No database connection.
+#### Pre-condition:<br/>
+* Login from the admin account.
+* URL of the order management page.
+#### Post-condition:
+* Failure: Stay on the same page and show an error message.
+* Exception: Stay on the same page and show an error message if possible.
+
+### Use Case 16
+
+#### Title: Change Order Status<br/>
+#### Actor: Admin<br/>
+#### Scenario: <br/>
+* Change order status for the next move.
+* Click on the 'next button".
+#### Exception:<br/>
+* Required page not found.
+* No internet connection.
+* No database connection.
+#### Pre-condition:<br/>
+* Login from the admin account.
+* Products must be ready for the next move.
+#### Post-condition:<br/>
+* Success: Show the success message.
+* Failure: Stay on the same page and show an error message.
+* Exception: Stay on the same page and show an error message if possible
+
+
