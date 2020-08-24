@@ -41,14 +41,14 @@ const NavigationLinks = () => {
 }
 ```
 ### Indentation:
-**We will use 4 spaces for indentation with K&R style [variant 1TBS (OTBS)].** <br/>
+**We will use 2 spaces for indentation with K&R style [variant 1TBS (OTBS)].** <br/>
 example:
 ```
 const StudentGrade = (grade) => {
-    if(grade >= 60) {
-        return 'passed!';
-    } else {
-        return 'failed!';
-    }
+  if(grade >= 60) {
+    return 'passed!';
+  } else {
+    return 'failed!';
+  }
 }
 ```
