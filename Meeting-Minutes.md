@@ -91,3 +91,48 @@ End Time: [11:47 pm]<br>
 </tr>
 </table>
 </html>
+
+### Meeting Minutes 3
+
+Date/Location: 12-08-2020, Google Meet.<br>
+Attendees: [S. M. Shahriar (SHS), Tarik Ahmed (TAD), Abu Saleh Akash (ASA)] <br>
+Start Time: [11:00 pm]<br>
+End Time: [11:37 pm]<br>
+
+#### Decisions
+
+* We will use Lucid chart for use case diagram.
+
+#### Actions
+
+1. Team members will prepare UI Design for each of the functions they will be working on.
+2. Team members will prepare a use case scenario for each of the functions they will be working on.
+3. Team members will prepare use case diagram for each of the functions they will be working on.
+
+<html> 
+     <table>
+     <caption><b>Action Table<b></caption>
+        <tr>
+            <th>Action</th>
+            <th>Allocated team member(s)</th>
+            <th>Deadline</th>
+            </tr>
+            <tr>
+            <td>Action 1,2,3</td>
+            <td align=center>TAD</td>
+             <td>15/08/2020</td>
+              </tr>
+            <tr>
+<td>Action 1,2,3</td>
+<td align=center> SHS </td>
+<td>15/08/2020</td>
+</tr>
+<tr>
+<td>Action 1,2,3</td>
+<td align=center> ASA </td>
+<td>15/08/2020</td>
+</tr>
+</table>
+</html>
+
+
