@@ -1,7 +1,3 @@
-### Color Palette
-
-<a href="https://ibb.co/1QLHWj9"><img src="https://i.ibb.co/vqH2nRJ/Color-Hunt-Palette-15830.png" alt="Color-Hunt-Palette-15830" border="0"></a>
-
 ### Home Page
 
 For better quality [HomePage](https://drive.google.com/file/d/1fTsXVEhZNwnPwRrsXGOMHYFhTRvZfzwx/view?usp=sharing) <br/>
